@@ -7,7 +7,7 @@ document.querySelector('#booking-form').addEventListener('submit', event => {
   const month = location.startsWith('Joinville') ? 'novembro' : 'outubro';
   const interest = region.value || 'Ainda não sei qual região — gostaria de orientação';
   const message = `Olá! Conheci a agenda de HiPro da Serenité pelo site. Tenho interesse em ${location}, em ${month}. Região: ${interest}. Gostaria de confirmar a data, os horários disponíveis, os valores e as condições da reserva.`;
-  window.location.assign('https://wa.me/5547991630667?text=' + encodeURIComponent(message));
+  window.location.assign('https://wa.me/554797493759?text=' + encodeURIComponent(message));
 });
 const dialog = document.querySelector('#photo-dialog');
 const expanded = document.querySelector('#expanded-photo');
