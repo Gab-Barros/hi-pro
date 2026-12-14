@@ -4,9 +4,8 @@ document.querySelectorAll('[data-region]').forEach(link => link.addEventListener
 document.querySelector('#booking-form').addEventListener('submit', event => {
   event.preventDefault();
   const location = city.value;
-  const month = location.startsWith('Joinville') ? 'novembro' : 'outubro';
   const interest = region.value || 'Ainda não sei qual região — gostaria de orientação';
-  const message = `Olá! Conheci a agenda de HiPro da Serenité pelo site. Tenho interesse em ${location}, em ${month}. Região: ${interest}. Gostaria de confirmar a data, os horários disponíveis, os valores e as condições da reserva.`;
+  const message = `Olá! Conheci a agenda de HiPro da Serenité pelo site. Tenho interesse em ${location}. Região: ${interest}. Gostaria de confirmar a data, os horários disponíveis, os valores e as condições da reserva.`;
   window.location.assign('https://wa.me/554797493759?text=' + encodeURIComponent(message));
 });
 const dialog = document.querySelector('#photo-dialog');
@@ -25,6 +24,6 @@ dialog.addEventListener('close', () => { document.body.classList.remove('modal-o
 function updateCityLabel() {
   const joinville = city.value.startsWith('Joinville');
   document.querySelector('.booking-location strong').textContent = joinville ? 'Joinville' : 'Balneário Camboriú';
-  document.querySelector('.booking-location small').textContent = joinville ? 'Novembro · Consulte a próxima agenda' : 'Outubro · Atendimento com horário marcado';
+  document.querySelector('.booking-location small').textContent = joinville ? 'Consulte a próxima agenda' : 'Atendimento com horário marcado';
 }
 city.addEventListener('change', updateCityLabel);
